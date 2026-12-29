@@ -45,10 +45,10 @@
 A Unity-based augmented reality application developed to visualise radiation leakage measurement data in an interactive 3D environment. Includes data integration, 3D model visualisation, filtering and controller-based interactions for Magic Leap 2.
 
 ### VR Safety Training
-Virtual reality training application developed with Unity, including interactive hand-tracking interactions.
+An immersive VR safety training application developed with Unity and C#. Implemented interactive training scenarios and hand-tracking interactions to support natural user interaction in virtual environments.
 
 ### Soil Moisture Inspection Robot
-Engineering project involving a robotic system for soil moisture inspection.
+An engineering project focused on a robotic system for soil moisture inspection, combining physical-system concepts and software-driven functionality.
 
 ### Industrial Equipment Management API
 A C#/.NET project focused on equipment management, maintenance records and REST API development. *(Add once published.)*
