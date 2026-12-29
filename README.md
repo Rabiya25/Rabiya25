@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://rabiya-two.vercel.app/">Portfolio</a> •
   <a href="https://github.com/Rabiya25">GitHub</a> •
-  <a href="[https://www.linkedin.com/in/rabiya-basri-a4a38326b/]">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/rabiya-basri-a4a38326b/">LinkedIn</a>
 </p>
 
 ---
