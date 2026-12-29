@@ -42,7 +42,7 @@
 ## Featured Projects
 
 ### AR Radiation Leakage Visualisation
-Unity-based AR application for visualising engineering measurement data in an interactive 3D environment.
+A Unity-based augmented reality application developed to visualise radiation leakage measurement data in an interactive 3D environment. Includes data integration, 3D model visualisation, filtering and controller-based interactions for Magic Leap 2.
 
 ### VR Safety Training
 Virtual reality training application developed with Unity, including interactive hand-tracking interactions.
