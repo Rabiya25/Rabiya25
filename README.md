@@ -1,66 +1,41 @@
+# Hi, I’m Rabiya Basri
+**Software Engineer | AR/VR/XR**
 
-<h1 align="center">Hi, I'm Rabiya Basri 👋</h1>
+I’m a software engineer with an M.Sc. in Software Engineering, specialising in AR/VR/XR and real-time 3D. I build interactive applications in C#/.NET and Unity that make complex technical data easier to see, explore and use.
 
-<h3 align="center">XR Developer | Unity & C# | Software Engineering</h3>
+[Portfolio](https://rabiya-two.vercel.app/) • [LinkedIn](https://www.linkedin.com/in/rabiya-basri-a4a38326b/) • [Email](mailto:rabiyabasri2025@gmail.com)
 
-<p align="center">
-  Software engineer interested in building interactive 3D applications,
-  immersive AR/VR experiences and practical software solutions.
-</p>
+## Experience
+- **Siemens Healthineers:** C#/.NET tools, Unity 3D visualization and an AR master’s thesis
+- **Technical University of Munich:** data collection and analysis with Python
+- **Accenture:** platform case review against quality and safety guidelines
 
-<p align="center">
-  <a href="https://rabiya-two.vercel.app/">Portfolio</a> •
-  <a href="https://github.com/Rabiya25">GitHub</a> •
-  <a href="https://www.linkedin.com/in/rabiya-basri-a4a38326b/">LinkedIn</a>
-</p>
-
----
-
-## About Me
-
-- 🎓 Master's graduate in Software Engineering from Hochschule Heilbronn, Germany.
-- 🥽 Experience developing AR/VR applications using Unity and C#.
-- 💻 Experience with C#, .NET, Python and software development.
-- 🔧 Worked on engineering applications involving data integration, 3D visualisation and interactive systems.
-- 🌱 Currently strengthening my skills in software architecture, problem-solving and algorithmic coding.
-- 📍 Based in Germany | Open to relocation.
-
-## Technical Skills
-
-**XR & 3D Development**
-- Unity, C#, AR/VR, OpenXR, Magic Leap 2
-
-**Software Development**
-- C#, .NET, Python, JavaScript, TypeScript
-
-**Data & Backend**
-- SQL, JSON, REST APIs, pandas
-
-**Tools & Platforms**
-- Git, GitHub, Docker, Terraform, Visual Studio Code
-
-## Featured Projects
-
-### AR Radiation Leakage Visualisation
-A Unity-based augmented reality application developed to visualise radiation leakage measurement data in an interactive 3D environment. Includes data integration, 3D model visualisation, filtering and controller-based interactions for Magic Leap 2.
+## Featured projects
+### AR Radiation Leakage 3D Visualization
+Master’s thesis app for Magic Leap 2 showing measurement data around a 3D collimator model, with threshold filtering and controller interaction. The project is confidential.  
+[Case study](https://rabiya-two.vercel.app/projects/radiation-leakage)
 
 ### VR Safety Training
-An immersive VR safety training application developed with Unity and C#. Implemented interactive training scenarios and hand-tracking interactions to support natural user interaction in virtual environments.
+Six training environments for Quest 2 with reusable hazard interactions and portal-based navigation.  
+[Case study](https://rabiya-two.vercel.app/projects/vr-safety)
 
 ### Soil Moisture Inspection Robot
-An engineering project focused on a robotic system for soil moisture inspection, combining physical-system concepts and software-driven functionality.
+Team project: a tracked robot with Bluetooth control and a 3D-printed arm carrying a moisture sensor.  
+[Case study](https://rabiya-two.vercel.app/projects/soil-inspection)
 
-### Industrial Equipment Management API
-A C#/.NET project focused on equipment management, maintenance records and REST API development. *(Add once published.)*
+### Industrial Digital Twin
+Data-driven digital twin built with Unity and C#.  
+[Repository](https://github.com/Rabiya25/IndustrialDigitalTwin)
 
-## Current Focus
+## Skills
+- **XR and 3D:** Unity (URP), OpenXR, XR Interaction Toolkit, ARCore, ARKit, Magic Leap 2, Meta Quest 2
+- **Programming:** C#, Python, C++, SQL
+- **Data:** .NET, SQL Server, JSON, CSV, pandas, Selenium
+- **Hardware and design:** Blender, Fusion 360, 3D printing, Arduino, Bluetooth
+- **Tools:** Unity Test Framework, Git, Visual Studio, VS Code
 
-- Building practical software engineering projects.
-- Improving problem-solving and coding interview skills.
-- Developing professional German communication skills.
+## Education
+**M.Sc. Software Engineering**, Hochschule Heilbronn (2023–2026)
 
----
-
-<p align="center">
-  <i>Building practical software. Exploring immersive technology. Learning continuously.</i>
-</p>
+**Languages:** English (C1), German (B1)  
+Based in Germany and open to relocation.
